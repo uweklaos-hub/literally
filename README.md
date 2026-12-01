@@ -33,7 +33,7 @@ Built with Devvit Web for Reddit's Game of the Day Hackathon.
 - Redis: per-user progress, daily and all-time sorted-set leaderboards, score distribution,
   streaks, community idiom queue
 - Scheduler cron for the daily post; moderator menu actions and forms for review
-- 45 curated idioms from 17 languages (15 days), plus community submissions, written by a professional translator
+- 45 curated idioms from 17 languages (15 days), plus community submissions
 
 ## Development
 
